@@ -3,6 +3,7 @@ from google import genai
 
 load_dotenv()
 client = genai.Client()
+print("Chat with Gemini! Type 'exit' to quit.")
 
 while True:
     user_message = input("You: ")
